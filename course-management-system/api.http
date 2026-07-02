@@ -1,0 +1,10 @@
+### Lấy thông tin khóa học theo ID (Sử dụng Request Parameter)
+GET http://localhost:8080/courses?search=1
+
+### Lấy toàn bộ các course
+GET http://localhost:8080/enrollments
+
+### Lấy toàn bộ các instructor
+GET http://localhost:8080/instructors
+
+
